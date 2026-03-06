@@ -1,0 +1,9 @@
+CPG companies receievd large volumes of customer feedback from multiple channels including social medias surveys and supprot tickets manually analyzing this feedback is time consuming and prone to missing critical insights effecting product development and marketing strategies.So there is a need for need for an AI summerization tool that extracts key themes and sentiment efficiently to support business decisions. 
+
+
+Solution expectations:-
+
+A Gen-Ai powered summerization agent that iingest bulk customer feedback and produces customer structured summaries including key complaint categories sentiment trends and actionable insights. Delivered via a simple web interface  . Delivered via simple web interface or CLI , supporting product and marketing teams to prioritize movements . Includes demo video amd basic documentation.
+
+data considerations
+access to anonymous feedback texts from social media platforms,survey responses and support tickets in text or json format. 
